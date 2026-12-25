@@ -29,4 +29,4 @@ npm test
 
 ## License
 
-MIT © 2026 jonah791
+PolyForm Noncommercial License 1.0.0 © jonah791
